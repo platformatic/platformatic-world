@@ -300,7 +300,7 @@ importers:
         version: 3.0.2
       undici:
         specifier: ^8.0.0
-        version: 8.13.1
+        version: 8.14.0
       wattpm:
         specifier: ^3.71.0
         version: 3.80.2(supports-color@10.2.2)
@@ -344,7 +344,7 @@ importers:
         version: 1.6.9
       undici:
         specifier: ^8.0.0
-        version: 8.13.1
+        version: 8.14.0
     devDependencies:
       '@types/node':
         specifier: ^26.0.0
@@ -4189,8 +4189,8 @@ packages:
     resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
     engines: {node: '>=20.18.1'}
 
-  undici@8.13.1:
-    resolution: {integrity: sha512-Kt7EaPjh0s93lJH/PmW3d5rhkcpUa6fS3jqZ7+YGxNd9L7Xy/i827xe4C2uhhq+pJebM4tQOl5AgHmW11G5Skg==}
+  undici@8.14.0:
+    resolution: {integrity: sha512-MqM6wqORYo0jb1WFUwFKZTFWFz6VeBMPj9op5Hq+RvlrQjISQCyLEfx5+/iqOLWC/LL1HliJ5t0NP1BgYpXeVQ==}
     engines: {node: '>=22.19.0'}
 
   unicorn-magic@0.1.0:
@@ -5539,7 +5539,7 @@ snapshots:
     dependencies:
       '@scalar/helpers': 0.19.0
       pathe: 2.0.3
-      undici: 8.13.1
+      undici: 8.14.0
       yaml: 2.9.1
 
   '@scalar/schemas@0.19.0':
@@ -8888,7 +8888,7 @@ snapshots:
 
   undici@7.30.2: {}
 
-  undici@8.13.1: {}
+  undici@8.14.0: {}
 
   unicorn-magic@0.1.0: {}
 
