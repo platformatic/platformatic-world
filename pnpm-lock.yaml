@@ -233,7 +233,7 @@ importers:
         version: link:../packages/world
       '@workflow/world':
         specifier: ^5.0.1
-        version: 5.4.0
+        version: 5.4.2
       next:
         specifier: ^16.0.0
         version: 16.4.6(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -351,7 +351,7 @@ importers:
         version: 26.6.11
       '@workflow/world':
         specifier: ^5.0.1
-        version: 5.4.0
+        version: 5.4.2
       typescript:
         specifier: ^6.0.0
         version: 6.0.3
@@ -1900,6 +1900,9 @@ packages:
   '@workflow/utils@5.1.1':
     resolution: {integrity: sha512-Ew38LKcOoO3Lg1uxB6bCykJICNgRoUbscks8YqNbDRa8IX+wJe+ZqA9a2RGaXgDCXYId+v0wMVAj8iKGtv3XNA==}
 
+  '@workflow/utils@5.2.0':
+    resolution: {integrity: sha512-fQAKNCh6rkwH13UNoKPL44Ym4gI4+8lqm4XeeWc1YaBAzI/xGrTZUeEgIPYdjih9ml00alIF9vp4bbT0FHReHw==}
+
   '@workflow/vite@4.0.33':
     resolution: {integrity: sha512-5VFYy9YYe+FXwOSRX8y2IBZP7PIb2kLy5ig1du+db18ROTSKp9eVmaoW7IOmap8D0lV3rS9r53Q1EZddt8MolA==}
 
@@ -1950,6 +1953,9 @@ packages:
 
   '@workflow/world@5.4.0':
     resolution: {integrity: sha512-PudtlSGr+yTJKFG0tHRpt0CSlPgVvwm9WzueDcRKWZCs4dvcy+2jNjYWTZzRYdc5eCOwY3zBI4/nlxDjNpVj7Q==}
+
+  '@workflow/world@5.4.2':
+    resolution: {integrity: sha512-8+5oigxNNxCPz83rTS+T+scCy2Ve1rczvZm+UvILWbL52kYxACziaBujLDDQ4fsXOnQHr28xHb8ph3/dz1n9AA==}
 
   '@xhmikosr/archive-type@8.1.0':
     resolution: {integrity: sha512-EXOjEbnZFE5c/nFMf4FOrEURVanzHpnkPYmnmr78u02/8hAhE0FMq8p9TK1IM0/bFr5VcyBUY0gfLm8f7dKy+Q==}
@@ -6358,6 +6364,10 @@ snapshots:
     dependencies:
       ms: 2.1.3
 
+  '@workflow/utils@5.2.0':
+    dependencies:
+      ms: 2.1.3
+
   '@workflow/vite@4.0.33(@opentelemetry/api@1.10.0)(@swc/helpers@0.5.23)(supports-color@8.1.1)(ws@8.22.1)':
     dependencies:
       '@workflow/builders': 4.1.23(@opentelemetry/api@1.10.0)(@swc/helpers@0.5.23)(supports-color@8.1.1)(ws@8.22.1)
@@ -6457,6 +6467,12 @@ snapshots:
   '@workflow/world@5.4.0':
     dependencies:
       '@workflow/utils': 5.1.1
+      ulid: 3.0.2
+      zod: 4.6.7
+
+  '@workflow/world@5.4.2':
+    dependencies:
+      '@workflow/utils': 5.2.0
       ulid: 3.0.2
       zod: 4.6.7
 
