@@ -285,7 +285,7 @@ importers:
         version: 1.6.9
       fastify:
         specifier: ^5.3.3
-        version: 5.12.8
+        version: 5.12.9
       fastify-plugin:
         specifier: ^6.0.0
         version: 6.0.1
@@ -329,7 +329,7 @@ importers:
         version: 26.6.12
       fastify:
         specifier: ^5.3.3
-        version: 5.12.8
+        version: 5.12.9
       typescript:
         specifier: ^6.0.0
         version: 6.0.3
@@ -2875,8 +2875,8 @@ packages:
   fastify-plugin@6.0.1:
     resolution: {integrity: sha512-4wW4RxSmvPXLrh5mgQEiu43qU3bw44N2ss4FTkTkQIbprUhE+/s43QX0j/ttcztdWK7PEkHqVthdc5GdEGDvjA==}
 
-  fastify@5.12.8:
-    resolution: {integrity: sha512-moP8exb2sCHLUbJkwp+I6C0padhy4D8lp0SdmzY7HhSdZuqm7O/u3o2aq7u8okaQ//33QDzj3G/u+FsSdB8Qzw==}
+  fastify@5.12.9:
+    resolution: {integrity: sha512-xyRcl5HTE58OhsiIVJv6spliW8tS8dRkBTrty6C39fFzFE2yx3hh1GFlEajmBTMzI9GPaPRw5M2p6iKy4c9PZg==}
 
   fastparallel@2.4.1:
     resolution: {integrity: sha512-qUmhxPgNHmvRjZKBFUNI0oZuuH9OlSIOXmJ98lhKPxMZZ7zS/Fi0wRHOihDSz0R1YiIOjxzOY4bq65YTcdBi2Q==}
@@ -5579,7 +5579,7 @@ snapshots:
       '@platformatic/foundation': 3.81.0(supports-color@10.2.2)
       change-case-all: 2.2.0
       execa: 10.2.1
-      fastify: 5.12.8
+      fastify: 5.12.9
       pino: 10.4.0
       undici: 7.30.5
     transitivePeerDependencies:
@@ -5655,7 +5655,7 @@ snapshots:
       cron: 4.4.2
       debounce: 4.0.0
       fastest-levenshtein: 1.0.16
-      fastify: 5.12.8
+      fastify: 5.12.9
       graphql: 16.15.0
       help-me: 5.0.0
       minimist: 1.2.8
@@ -5704,7 +5704,7 @@ snapshots:
       env-schema: 8.0.2
       execa: 10.2.1
       fast-json-patch: 3.1.3
-      fastify: 5.12.8
+      fastify: 5.12.9
       fastify-plugin: 6.0.1
       graphql: 16.15.0
       help-me: 5.0.0
@@ -7660,7 +7660,7 @@ snapshots:
 
   fastify-plugin@6.0.1: {}
 
-  fastify@5.12.8:
+  fastify@5.12.9:
     dependencies:
       '@fastify/ajv-compiler': 4.0.9
       '@fastify/error': 4.3.0
