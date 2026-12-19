@@ -233,7 +233,7 @@ importers:
         version: link:../packages/world
       '@workflow/world':
         specifier: ^5.0.1
-        version: 5.5.1
+        version: 5.5.2
       next:
         specifier: ^16.0.0
         version: 16.5.3(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -351,7 +351,7 @@ importers:
         version: 26.6.12
       '@workflow/world':
         specifier: ^5.0.1
-        version: 5.5.1
+        version: 5.5.2
       typescript:
         specifier: ^6.0.0
         version: 6.0.3
@@ -2113,6 +2113,9 @@ packages:
   '@workflow/utils@5.2.1':
     resolution: {integrity: sha512-XGNgQ0jhNZOU7v7ncUjgVIkw12gwIu6XaKvJe4dOmhHu2Lyu1+Q7Wne/kKyVB6qogpaQENwZb8JB1Tc3QyMaRw==}
 
+  '@workflow/utils@5.2.2':
+    resolution: {integrity: sha512-P5uBeaXUJnaMwh6s2a59KUbEO43J6p6b6yeyb4/95Gl6YBIWECwGCu6Tid1GXW5p8EYv2EJh5AAOdYzJ2sUCIQ==}
+
   '@workflow/vite@4.0.34':
     resolution: {integrity: sha512-7VSCuWBS7vFa7t2Qsu35Z9Web3CJL4FyRcDNO1+B1vRBHmZXwewG+dE32FKsFwV9Uc0KsthanlCovfmRBHOpXQ==}
 
@@ -2164,8 +2167,8 @@ packages:
   '@workflow/world@5.4.5':
     resolution: {integrity: sha512-xaPxsHicOmTKJjW5r+kX+zHHXm/yEniGCvCratMrmO24XIBIXgC0V4xZWwcDVt2A0jqVAokv60dH9fIlozKHvA==}
 
-  '@workflow/world@5.5.1':
-    resolution: {integrity: sha512-K+PQAvdDmfaqG5GFxykXLK1W2/j40Smjl7+s3iX2p+hlXifSvcT5y0Amx56cRigTzFG4XQpEo1o1LZFibqJxMQ==}
+  '@workflow/world@5.5.2':
+    resolution: {integrity: sha512-gWOPB34xk00qCBRDcpW9p9tMQtncufg00Vx6IrK9nQEhTUTToNnXTesMmbu0qhHIDmkh9OU35A+pJqTNLMObUw==}
 
   '@xhmikosr/archive-type@8.1.0':
     resolution: {integrity: sha512-EXOjEbnZFE5c/nFMf4FOrEURVanzHpnkPYmnmr78u02/8hAhE0FMq8p9TK1IM0/bFr5VcyBUY0gfLm8f7dKy+Q==}
@@ -6658,6 +6661,10 @@ snapshots:
     dependencies:
       ms: 2.1.3
 
+  '@workflow/utils@5.2.2':
+    dependencies:
+      ms: 2.1.3
+
   '@workflow/vite@4.0.34(@opentelemetry/api@1.10.0)(@swc/helpers@0.5.24)(supports-color@8.1.1)(ws@8.23.2)':
     dependencies:
       '@workflow/builders': 4.1.24(@opentelemetry/api@1.10.0)(@swc/helpers@0.5.24)(supports-color@8.1.1)(ws@8.23.2)
@@ -6761,9 +6768,9 @@ snapshots:
       ulid: 3.0.2
       zod: 4.6.7
 
-  '@workflow/world@5.5.1':
+  '@workflow/world@5.5.2':
     dependencies:
-      '@workflow/utils': 5.2.1
+      '@workflow/utils': 5.2.2
       ulid: 3.0.2
       zod: 4.6.7
 
