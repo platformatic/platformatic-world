@@ -281,8 +281,8 @@ importers:
         specifier: ^3.71.0
         version: 3.82.2(supports-color@10.2.2)
       cbor-x:
-        specifier: 1.6.9
-        version: 1.6.9
+        specifier: 1.6.11
+        version: 1.6.11
       fastify:
         specifier: ^5.3.3
         version: 5.12.10
@@ -340,8 +340,8 @@ importers:
         specifier: ^3.71.0
         version: 3.82.2
       cbor-x:
-        specifier: 1.6.9
-        version: 1.6.9
+        specifier: 1.6.11
+        version: 1.6.11
       undici:
         specifier: ^8.0.0
         version: 8.14.1
@@ -2522,6 +2522,9 @@ packages:
 
   cbor-x@1.6.0:
     resolution: {integrity: sha512-0kareyRwHSkL6ws5VXHEf8uY1liitysCVJjlmhaLG+IXLqhSaOO+t63coaso7yjwEzWZzLy8fJo06gZDVQM9Qg==}
+
+  cbor-x@1.6.11:
+    resolution: {integrity: sha512-g47gJhq2oBXdNBnDO09NiDayHWBhUdmUv75E71/i0sZfX9UegsDOhZ2lMnfs3LzxUSXhrzcAT+C2pwwOYiTqLg==}
 
   cbor-x@1.6.9:
     resolution: {integrity: sha512-TCT9XHLb4iPGQ99fpQjcTRncbus6cXHvSD/RY+bPrDACBCJKiQLmAM6r7/BgQcI5i+8h4gwp4vjfb6S6T8bPGw==}
@@ -7346,6 +7349,10 @@ snapshots:
     optional: true
 
   cbor-x@1.6.0:
+    optionalDependencies:
+      cbor-extract: 2.2.3
+
+  cbor-x@1.6.11:
     optionalDependencies:
       cbor-extract: 2.2.3
 
