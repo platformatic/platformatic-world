@@ -233,7 +233,7 @@ importers:
         version: link:../packages/world
       '@workflow/world':
         specifier: ^5.0.1
-        version: 5.5.3
+        version: 5.5.4
       next:
         specifier: ^16.0.0
         version: 16.5.3(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -351,7 +351,7 @@ importers:
         version: 26.6.12
       '@workflow/world':
         specifier: ^5.0.1
-        version: 5.5.3
+        version: 5.5.4
       typescript:
         specifier: ^6.0.0
         version: 6.0.3
@@ -2265,6 +2265,9 @@ packages:
 
   '@workflow/world@5.5.3':
     resolution: {integrity: sha512-CJT3lLyvRCGpdkPvF77pELjertmwxmzAPIA/GeqhPXo4VKVDwphEkFYqBLd5cipOO7DAzUAa4LmnzuwLFEHg0Q==}
+
+  '@workflow/world@5.5.4':
+    resolution: {integrity: sha512-gRLSYyAn9zNOPittxjygdGH+2+UF17uCCBrkmuJNuGxz4Kw5pG13YnXmWdusHP+0F46ud0y1lv4gUbKHnh8w5Q==}
 
   '@xhmikosr/archive-type@8.1.0':
     resolution: {integrity: sha512-EXOjEbnZFE5c/nFMf4FOrEURVanzHpnkPYmnmr78u02/8hAhE0FMq8p9TK1IM0/bFr5VcyBUY0gfLm8f7dKy+Q==}
@@ -6962,6 +6965,12 @@ snapshots:
       zod: 4.6.7
 
   '@workflow/world@5.5.3':
+    dependencies:
+      '@workflow/utils': 5.2.2
+      ulid: 3.0.2
+      zod: 4.6.7
+
+  '@workflow/world@5.5.4':
     dependencies:
       '@workflow/utils': 5.2.2
       ulid: 3.0.2
